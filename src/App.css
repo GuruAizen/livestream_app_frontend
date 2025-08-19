@@ -1,0 +1,11 @@
+.App {
+  text-align: center;
+}
+
+/* App.css */
+div[style*="resize: both"] {
+  min-width: 50px;
+  min-height: 30px;
+  max-width: 300px;
+  max-height: 200px;
+}
